@@ -1111,11 +1111,6 @@
             <eid>nTHsYUoeDJL_tIJ//dxxLqK</eid>
             <durationType>quarter</durationType>
             <Note>
-              <eid>XoaqoBU8+gD_9tne78qdIkC</eid>
-              <pitch>71</pitch>
-              <tpc>19</tpc>
-              </Note>
-            <Note>
               <eid>O38XNxahnMN_2rMBzF9pgH</eid>
               <pitch>79</pitch>
               <tpc>15</tpc>
@@ -11124,11 +11119,6 @@
             <eid>CBVFItKJAWM_YN5wZpM4XLD</eid>
             <durationType>whole</durationType>
             <Note>
-              <eid>XyF4yLdxryD_nKnGwi+9PlC</eid>
-              <pitch>54</pitch>
-              <tpc>20</tpc>
-              </Note>
-            <Note>
               <eid>enaQpBtM3NB_HuGGoVyHCgN</eid>
               <pitch>69</pitch>
               <tpc>17</tpc>
@@ -13147,6 +13137,11 @@
             <durationType>measure</durationType>
             <duration>4/4</duration>
             </Rest>
+          <Clef>
+            <concertClefType>F8va</concertClefType>
+            <transposingClefType>F8va</transposingClefType>
+            <eid>x/1vUVCfD7E_DYUzazI7qr</eid>
+            </Clef>
           </voice>
         </Measure>
       <Measure>
@@ -13155,7 +13150,7 @@
             <eid>IDDVnksdBlH_MvXqPRtP/JK</eid>
             <durationType>quarter</durationType>
             <Articulation>
-              <subtype>articStaccatoAbove</subtype>
+              <subtype>articStaccatoBelow</subtype>
               <eid>bespKz/C67_VxH8kIUfl1H</eid>
               </Articulation>
             <Note>
@@ -13377,7 +13372,7 @@
             <eid>ares3lfp/yK_sio0B+2GAnO</eid>
             <durationType>quarter</durationType>
             <Articulation>
-              <subtype>articStaccatoAbove</subtype>
+              <subtype>articStaccatoBelow</subtype>
               <eid>pZuj8m+jH2H_ELoFxA33gfK</eid>
               </Articulation>
             <Note>
@@ -13421,6 +13416,11 @@
               <eid>/iLbahVnjDJ_rK2/Smw1elG</eid>
               <pitch>67</pitch>
               <tpc>15</tpc>
+              </Note>
+            <Note>
+              <eid>RrZyULaMbkC_2VshxOoASHD</eid>
+              <pitch>71</pitch>
+              <tpc>19</tpc>
               </Note>
             </Chord>
           <Chord>
@@ -13573,6 +13573,14 @@
                 </location>
               </prev>
             </Spanner>
+          <location>
+            <fractions>1/4</fractions>
+            </location>
+          <Clef>
+            <concertClefType>F</concertClefType>
+            <transposingClefType>F</transposingClefType>
+            <eid>XTsjcXFCObB_RqHkwyf1BE</eid>
+            </Clef>
           </voice>
         </Measure>
       <Measure>
@@ -14341,6 +14349,10 @@
             <durationType>quarter</durationType>
             <Note>
               <eid>d9KhOl/3DJC_ixXRQ54Ru+N</eid>
+              <Fingering>
+                <eid>Dv4U8tZHEbH_MhwQXnHi1iN</eid>
+                <text>1</text>
+                </Fingering>
               <pitch>43</pitch>
               <tpc>15</tpc>
               </Note>
@@ -14350,6 +14362,10 @@
             <durationType>quarter</durationType>
             <Note>
               <eid>znREX1V7ZD_JDk5GvmLwkI</eid>
+              <Fingering>
+                <eid>AajHKlWIm3J_9RSRADFWKOC</eid>
+                <text>4</text>
+                </Fingering>
               <pitch>48</pitch>
               <tpc>14</tpc>
               </Note>
@@ -17293,12 +17309,8 @@
       <Measure>
         <voice>
           <Rest>
-            <eid>LWRPoYjzHnE_BbTAQF/srhG</eid>
-            <durationType>quarter</durationType>
-            </Rest>
-          <Rest>
-            <eid>/tHQKgmc+gG_7ivORockttE</eid>
-            <durationType>quarter</durationType>
+            <eid>M2MFtQ8T6vE_Xrcs3VvXyoJ</eid>
+            <durationType>half</durationType>
             </Rest>
           <Rest>
             <eid>RJyHzBFy9cE_WpcOtpbV87C</eid>
@@ -17527,12 +17539,8 @@
       <Measure>
         <voice>
           <Rest>
-            <eid>4vWzmffZ2oM_Kqp1ZKh9SiM</eid>
-            <durationType>quarter</durationType>
-            </Rest>
-          <Rest>
-            <eid>UQDOuXqeweM_IVUdjjR2XKF</eid>
-            <durationType>quarter</durationType>
+            <eid>OCg6Z8ae+FO_Op3G3e7lnWI</eid>
+            <durationType>half</durationType>
             </Rest>
           <Chord>
             <eid>Er8eRsyC39K_FJzigts58ME</eid>
@@ -19353,6 +19361,7 @@
               <style>tuplet</style>
               <text>3</text>
               </Number>
+            <direction>up</direction>
             </Tuplet>
           <Chord>
             <eid>6kjum57vgyB_tLSBp6WYb8M</eid>
@@ -19368,6 +19377,17 @@
             <durationType>eighth</durationType>
             <Note>
               <eid>kZdGGCxcOsE_YOSlFyZ83yJ</eid>
+              <Spanner type="Tie">
+                <Tie>
+                  <eid>1JwZpNBseGN_da4iumK0UHF</eid>
+                  </Tie>
+                <next>
+                  <location>
+                    <measures>1</measures>
+                    <fractions>-11/12</fractions>
+                    </location>
+                  </next>
+                </Spanner>
               <pitch>57</pitch>
               <tpc>17</tpc>
               </Note>
@@ -19386,12 +19406,21 @@
               <style>tuplet</style>
               <text>3</text>
               </Number>
+            <direction>up</direction>
             </Tuplet>
           <Chord>
             <eid>jBoYqmJ95/J_81oP+54t+nI</eid>
             <durationType>quarter</durationType>
             <Note>
               <eid>ic5p+YUI2G_gX6UvuHhxCN</eid>
+              <Spanner type="Tie">
+                <prev>
+                  <location>
+                    <measures>-1</measures>
+                    <fractions>11/12</fractions>
+                    </location>
+                  </prev>
+                </Spanner>
               <pitch>57</pitch>
               <tpc>17</tpc>
               </Note>
@@ -19401,6 +19430,10 @@
             <durationType>eighth</durationType>
             <Note>
               <eid>+Vp3RMqm9PD_ZQmJl9ZaMM</eid>
+              <Fingering>
+                <eid>sU1nV1fTk5K_Osz6d5rUYbG</eid>
+                <text>5</text>
+                </Fingering>
               <pitch>51</pitch>
               <tpc>11</tpc>
               </Note>
@@ -19415,6 +19448,7 @@
               <style>tuplet</style>
               <text>3</text>
               </Number>
+            <direction>up</direction>
             </Tuplet>
           <Chord>
             <eid>lNdM/LBuT8M_fu4gjI/E/rF</eid>
@@ -19444,6 +19478,7 @@
               <style>tuplet</style>
               <text>3</text>
               </Number>
+            <direction>up</direction>
             </Tuplet>
           <Chord>
             <eid>VURnmj/PRkC_hXyq3YM1EqM</eid>
@@ -19482,6 +19517,7 @@
               <style>tuplet</style>
               <text>3</text>
               </Number>
+            <direction>up</direction>
             </Tuplet>
           <Chord>
             <eid>667IAnP1EVJ_lKcW2ohHpHE</eid>
@@ -19532,6 +19568,7 @@
               <style>tuplet</style>
               <text>3</text>
               </Number>
+            <direction>up</direction>
             </Tuplet>
           <Chord>
             <eid>p/zhsL+yhFO_emOMZWDXIeM</eid>
@@ -19539,6 +19576,10 @@
             <StemDirection>down</StemDirection>
             <Note>
               <eid>X+C5oSaItlG_OnKR17NWuUM</eid>
+              <Fingering>
+                <eid>fnEI/GyZ0QI_gC1Y+/EcyBB</eid>
+                <text>4</text>
+                </Fingering>
               <pitch>48</pitch>
               <tpc>14</tpc>
               </Note>
@@ -19562,6 +19603,7 @@
               <style>tuplet</style>
               <text>3</text>
               </Number>
+            <direction>up</direction>
             </Tuplet>
           <Chord>
             <eid>dEhE8kZWkTL_WJOj7RbICqB</eid>
@@ -19620,11 +19662,11 @@
             <Note>
               <eid>s9uEqFa2NKH_joZJ4ytyx2</eid>
               <Accidental>
-                <subtype>accidentalFlat</subtype>
-                <eid>SQ5onTbBhiI_yr+f88U18AL</eid>
+                <subtype>accidentalNatural</subtype>
+                <eid>jJx93E0ICL_oDRoGHCb/rN</eid>
                 </Accidental>
               <pitch>47</pitch>
-              <tpc>7</tpc>
+              <tpc>19</tpc>
               </Note>
             </Chord>
           <endTuplet/>
@@ -19633,10 +19675,6 @@
             <durationType>quarter</durationType>
             <Note>
               <eid>8nHw8oU7MwI_AVQewKkgLxB</eid>
-              <Accidental>
-                <subtype>accidentalNatural</subtype>
-                <eid>Glr7irjWNeP_wN9w799TLqB</eid>
-                </Accidental>
               <pitch>48</pitch>
               <tpc>14</tpc>
               </Note>
@@ -20677,12 +20715,8 @@
       <Measure>
         <voice>
           <Rest>
-            <eid>k/GXpYz20KB_CZmzCqWmPyK</eid>
-            <durationType>quarter</durationType>
-            </Rest>
-          <Rest>
-            <eid>3mCOZs52a2C_IQs+DM4sBqE</eid>
-            <durationType>quarter</durationType>
+            <eid>8duztWpJlKL_ybsXZdozQr</eid>
+            <durationType>half</durationType>
             </Rest>
           <Tuplet>
             <eid>7dDfOH7VsgE_FElEXdVpkAK</eid>
@@ -21401,12 +21435,8 @@
       <Measure>
         <voice>
           <Rest>
-            <eid>cuDpeZ9GGWP_MBndSMonL2D</eid>
-            <durationType>quarter</durationType>
-            </Rest>
-          <Rest>
-            <eid>mEkoHgX7gYK_yvJJACtDrxE</eid>
-            <durationType>quarter</durationType>
+            <eid>nGbJJn4j1hJ_Pd75k8dSbvO</eid>
+            <durationType>half</durationType>
             </Rest>
           <Rest>
             <eid>6xDp2XTvCNP_pW+lHatGAgF</eid>
@@ -21565,11 +21595,15 @@
         </Measure>
       <Measure>
         <voice>
-          <Rest>
-            <eid>ZWh2omJxu3E_WjNtY6SMK9E</eid>
-            <durationType>measure</durationType>
-            <duration>4/4</duration>
-            </Rest>
+          <Chord>
+            <eid>miMbRfVSawH_p3HIuamfyIE</eid>
+            <durationType>whole</durationType>
+            <Note>
+              <eid>ylxykieFWuB_iyarF3FiKyL</eid>
+              <pitch>54</pitch>
+              <tpc>20</tpc>
+              </Note>
+            </Chord>
           <location>
             <fractions>-1/8</fractions>
             <timeTick>1</timeTick>
@@ -21974,6 +22008,7 @@
               <style>tuplet</style>
               <text>3</text>
               </Number>
+            <direction>up</direction>
             </Tuplet>
           <Chord>
             <eid>CpIk6lQvIi_+X7qkAhd4eI</eid>
@@ -21994,11 +22029,19 @@
             <durationType>eighth</durationType>
             <Note>
               <eid>EhpnYQWKP2N_E30UJ88JDlI</eid>
+              <Fingering>
+                <eid>Iz34VGxwyqE_sfP8+QLMZPJ</eid>
+                <text>4</text>
+                </Fingering>
               <pitch>52</pitch>
               <tpc>18</tpc>
               </Note>
             <Note>
               <eid>BTRTFNPJtOD_Usl0awSgh2O</eid>
+              <Fingering>
+                <eid>XhcLBHe2xBJ_eWiQxpvHkyN</eid>
+                <text>2</text>
+                </Fingering>
               <pitch>55</pitch>
               <tpc>15</tpc>
               </Note>
@@ -22017,17 +22060,26 @@
               <style>tuplet</style>
               <text>3</text>
               </Number>
+            <direction>up</direction>
             </Tuplet>
           <Chord>
             <eid>n0ui+9T5PLG_4dVWH9ZZrzN</eid>
             <durationType>quarter</durationType>
             <Note>
               <eid>gbhWjsZUhwC_Ull/1llJTID</eid>
+              <Fingering>
+                <eid>/MN4lIw7LoB_nSAm1TmPuEC</eid>
+                <text>3</text>
+                </Fingering>
               <pitch>54</pitch>
               <tpc>20</tpc>
               </Note>
             <Note>
               <eid>Iqu4AQI1bN_zCPMIE8BmjF</eid>
+              <Fingering>
+                <eid>gO6yJ1zVXUF_QaFIaAuKanE</eid>
+                <text>1</text>
+                </Fingering>
               <pitch>57</pitch>
               <tpc>17</tpc>
               </Note>
@@ -22037,6 +22089,10 @@
             <durationType>eighth</durationType>
             <Note>
               <eid>XDCdarbIgeL_8DtSyjVSWnM</eid>
+              <Fingering>
+                <eid>dm4B5B5995G_o6WC6Sqctz</eid>
+                <text>2</text>
+                </Fingering>
               <Spanner type="Tie">
                 <Tie>
                   <eid>iVxtJrseyML_b4dipyUpzPP</eid>
@@ -22052,6 +22108,10 @@
               </Note>
             <Note>
               <eid>Akmw/mtvxN_vlkuKvi+R1O</eid>
+              <Fingering>
+                <eid>/igbzpm3llP_euue3OMxgDB</eid>
+                <text>1</text>
+                </Fingering>
               <Spanner type="Tie">
                 <Tie>
                   <eid>be8f9+tiEZI_QNPR77piA5D</eid>
@@ -22076,6 +22136,7 @@
               <style>tuplet</style>
               <text>3</text>
               </Number>
+            <direction>up</direction>
             </Tuplet>
           <Chord>
             <eid>eSIcY/aWVoO_GxS3KmEEWnI</eid>
@@ -22110,11 +22171,19 @@
             <durationType>quarter</durationType>
             <Note>
               <eid>yq+4Nm1CN4_qdnmmrGkQgK</eid>
+              <Fingering>
+                <eid>FGEYLW2L36N_PIJkIbm0xoJ</eid>
+                <text>3</text>
+                </Fingering>
               <pitch>52</pitch>
               <tpc>18</tpc>
               </Note>
             <Note>
               <eid>+mzkSUCGaYH_YkM5VNCnem</eid>
+              <Fingering>
+                <eid>H03QN+tCKHC_9eJJO2AzKkH</eid>
+                <text>1</text>
+                </Fingering>
               <pitch>55</pitch>
               <tpc>15</tpc>
               </Note>
@@ -22129,6 +22198,7 @@
               <style>tuplet</style>
               <text>3</text>
               </Number>
+            <direction>up</direction>
             </Tuplet>
           <Chord>
             <eid>V2R4YQqmg8K_vG9yYbJGriF</eid>
@@ -22182,6 +22252,7 @@
               <style>tuplet</style>
               <text>3</text>
               </Number>
+            <direction>up</direction>
             </Tuplet>
           <Chord>
             <eid>MDaq/iapoTD_fjbUAvdeFMN</eid>
