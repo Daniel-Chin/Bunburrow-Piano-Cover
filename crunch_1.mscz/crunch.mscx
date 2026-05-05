@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<museScore version="4.50">
-  <programVersion>4.5.2</programVersion>
+<museScore version="4.60">
+  <programVersion>4.6.3</programVersion>
   <programRevision></programRevision>
   <Score>
     <eid>yLsobVBFXlB_L+X/hTcc9+D</eid>
@@ -75,14 +75,16 @@
         </section>
       </Order>
     <Part id="1">
-      <Staff id="1">
+      <Staff>
+        <eid>VbWrVo6OcNH_jQi9rAWLskC</eid>
         <StaffType group="pitched">
           <name>stdNormal</name>
           </StaffType>
         <bracket type="1" span="2" col="0" visible="1"/>
         <barLineSpan>1</barLineSpan>
         </Staff>
-      <Staff id="2">
+      <Staff>
+        <eid>EXuKv7GC6rG_+jdFDvlRPHP</eid>
         <StaffType group="pitched">
           <name>stdNormal</name>
           </StaffType>
@@ -1110,6 +1112,11 @@
           <Chord>
             <eid>nTHsYUoeDJL_tIJ//dxxLqK</eid>
             <durationType>quarter</durationType>
+            <Note>
+              <eid>erqapHO6VEC_f8TPtRkkrlJ</eid>
+              <pitch>71</pitch>
+              <tpc>19</tpc>
+              </Note>
             <Note>
               <eid>O38XNxahnMN_2rMBzF9pgH</eid>
               <pitch>79</pitch>
@@ -12821,6 +12828,8 @@
           <Spanner type="HairPin">
             <HairPin>
               <subtype>0</subtype>
+              <beginHookHeight>-1.9</beginHookHeight>
+              <endHookHeight>-1.9</endHookHeight>
               <eid>9865upXxfF_Bzr1ZoD1w1K</eid>
               <Segment>
                 <subtype>0</subtype>
@@ -13134,19 +13143,10 @@
         </Measure>
       <Measure>
         <voice>
-          <Chord>
-            <eid>IDDVnksdBlH_MvXqPRtP/JK</eid>
+          <Rest>
+            <eid>ZMnodNz0W2B_7SLmxGiYwlF</eid>
             <durationType>quarter</durationType>
-            <Articulation>
-              <subtype>articStaccatoBelow</subtype>
-              <eid>bespKz/C67_VxH8kIUfl1H</eid>
-              </Articulation>
-            <Note>
-              <eid>XAVj/V4KcpC_oMQVQBOZkGM</eid>
-              <pitch>59</pitch>
-              <tpc>19</tpc>
-              </Note>
-            </Chord>
+            </Rest>
           <Spanner type="Pedal">
             <Pedal>
               <lineVisible>0</lineVisible>
@@ -13165,61 +13165,14 @@
                 </location>
               </next>
             </Spanner>
-          <Tuplet>
-            <eid>qfWslVLFPy_/3LqXz33hwE</eid>
-            <normalNotes>2</normalNotes>
-            <actualNotes>3</actualNotes>
-            <baseNote>eighth</baseNote>
-            <Number>
-              <style>tuplet</style>
-              <text>3</text>
-              </Number>
-            </Tuplet>
-          <Chord>
-            <eid>+mcO+KvboHM_NHVkLLx1/C</eid>
+          <Rest>
+            <eid>w1Gjqz4H5bE_kPMl2anxNRG</eid>
             <durationType>quarter</durationType>
-            <Note>
-              <eid>qZkqo74x+FI_MwdgRxiaXlJ</eid>
-              <pitch>64</pitch>
-              <tpc>18</tpc>
-              </Note>
-            </Chord>
-          <Chord>
-            <eid>mO6XBuX9WOL_8GRt/sc8V1G</eid>
-            <durationType>eighth</durationType>
-            <Note>
-              <eid>d/fTPlZNUuI_WgX13E31/ZB</eid>
-              <Spanner type="Tie">
-                <Tie>
-                  <eid>Z3G/x4X1B2D_amyVc6MgIhM</eid>
-                  </Tie>
-                <next>
-                  <location>
-                    <fractions>1/12</fractions>
-                    </location>
-                  </next>
-                </Spanner>
-              <pitch>66</pitch>
-              <tpc>20</tpc>
-              </Note>
-            </Chord>
-          <endTuplet/>
-          <Chord>
-            <eid>xGwbZH6DnkI_XEkFFRfyDUJ</eid>
+            </Rest>
+          <Rest>
+            <eid>xZS+yTxOaFE_XYPlr4aqAUD</eid>
             <durationType>quarter</durationType>
-            <Note>
-              <eid>esFkriGEj/P_T2tGPwrUlKL</eid>
-              <Spanner type="Tie">
-                <prev>
-                  <location>
-                    <fractions>-1/12</fractions>
-                    </location>
-                  </prev>
-                </Spanner>
-              <pitch>66</pitch>
-              <tpc>20</tpc>
-              </Note>
-            </Chord>
+            </Rest>
           <Rest>
             <eid>KwY8aBASTTL_UgC7s3o0r9O</eid>
             <visible>0</visible>
@@ -13356,19 +13309,10 @@
         </Measure>
       <Measure>
         <voice>
-          <Chord>
-            <eid>ares3lfp/yK_sio0B+2GAnO</eid>
+          <Rest>
+            <eid>Hct+BUlsbAC_L80Kk/IZbLO</eid>
             <durationType>quarter</durationType>
-            <Articulation>
-              <subtype>articStaccatoBelow</subtype>
-              <eid>pZuj8m+jH2H_ELoFxA33gfK</eid>
-              </Articulation>
-            <Note>
-              <eid>ArLrQBdayAM_4DV1z32gKWC</eid>
-              <pitch>59</pitch>
-              <tpc>19</tpc>
-              </Note>
-            </Chord>
+            </Rest>
           <Spanner type="Pedal">
             <Pedal>
               <lineVisible>0</lineVisible>
@@ -13387,66 +13331,14 @@
                 </location>
               </next>
             </Spanner>
-          <Tuplet>
-            <eid>h1fbu2CsnTM_DlN2D3m7uaO</eid>
-            <normalNotes>2</normalNotes>
-            <actualNotes>3</actualNotes>
-            <baseNote>eighth</baseNote>
-            <Number>
-              <style>tuplet</style>
-              <text>3</text>
-              </Number>
-            </Tuplet>
-          <Chord>
-            <eid>9Fz4YJO/MzF_TcOxhK0l7pF</eid>
+          <Rest>
+            <eid>gLi9fAj7KeM_sH4J+hjMu0L</eid>
             <durationType>quarter</durationType>
-            <Note>
-              <eid>/iLbahVnjDJ_rK2/Smw1elG</eid>
-              <pitch>67</pitch>
-              <tpc>15</tpc>
-              </Note>
-            <Note>
-              <eid>RrZyULaMbkC_2VshxOoASHD</eid>
-              <pitch>71</pitch>
-              <tpc>19</tpc>
-              </Note>
-            </Chord>
-          <Chord>
-            <eid>fEWS6u8MOmE_tf3X/yRBVcM</eid>
-            <durationType>eighth</durationType>
-            <Note>
-              <eid>+rQtYTzPy_zT2TUL/CRwK</eid>
-              <Spanner type="Tie">
-                <Tie>
-                  <eid>x3zC3fQmOiO_3uq0+9VSG8J</eid>
-                  </Tie>
-                <next>
-                  <location>
-                    <fractions>1/12</fractions>
-                    </location>
-                  </next>
-                </Spanner>
-              <pitch>69</pitch>
-              <tpc>17</tpc>
-              </Note>
-            </Chord>
-          <endTuplet/>
-          <Chord>
-            <eid>6KiwnvqyDLC_lZ7zMaiNyTG</eid>
+            </Rest>
+          <Rest>
+            <eid>dpV7yOi3maB_OPv1WsoMOqP</eid>
             <durationType>quarter</durationType>
-            <Note>
-              <eid>QYYB1prIJOO_PTqAHH1M/aH</eid>
-              <Spanner type="Tie">
-                <prev>
-                  <location>
-                    <fractions>-1/12</fractions>
-                    </location>
-                  </prev>
-                </Spanner>
-              <pitch>69</pitch>
-              <tpc>17</tpc>
-              </Note>
-            </Chord>
+            </Rest>
           <Rest>
             <eid>dARk5ANH7YC_Hvt+nFU1k7F</eid>
             <visible>0</visible>
@@ -15959,6 +15851,8 @@
           <Spanner type="HairPin">
             <HairPin>
               <subtype>2</subtype>
+              <beginHookHeight>-1.9</beginHookHeight>
+              <endHookHeight>-1.9</endHookHeight>
               <eid>k/K4wFu7tBO_mS1Ihc24I8D</eid>
               </HairPin>
             <next>
@@ -17757,11 +17651,6 @@
             <durationType>measure</durationType>
             <duration>4/4</duration>
             </Rest>
-          <Clef>
-            <concertClefType>F8vb</concertClefType>
-            <transposingClefType>F8vb</transposingClefType>
-            <eid>A7GtzG6eIoF_g+BrtJDRSaC</eid>
-            </Clef>
           </voice>
         </Measure>
       <Measure>
@@ -17786,7 +17675,7 @@
                     </location>
                   </next>
                 </Spanner>
-              <pitch>36</pitch>
+              <pitch>48</pitch>
               <tpc>14</tpc>
               </Note>
             <Note>
@@ -17801,7 +17690,7 @@
                     </location>
                   </next>
                 </Spanner>
-              <pitch>43</pitch>
+              <pitch>55</pitch>
               <tpc>15</tpc>
               </Note>
             <Note>
@@ -17816,7 +17705,7 @@
                     </location>
                   </next>
                 </Spanner>
-              <pitch>47</pitch>
+              <pitch>59</pitch>
               <tpc>19</tpc>
               </Note>
             </Chord>
@@ -17836,7 +17725,7 @@
                     </location>
                   </prev>
                 </Spanner>
-              <pitch>36</pitch>
+              <pitch>48</pitch>
               <tpc>14</tpc>
               </Note>
             <Note>
@@ -17848,7 +17737,7 @@
                     </location>
                   </prev>
                 </Spanner>
-              <pitch>43</pitch>
+              <pitch>55</pitch>
               <tpc>15</tpc>
               </Note>
             <Note>
@@ -17860,7 +17749,7 @@
                     </location>
                   </prev>
                 </Spanner>
-              <pitch>47</pitch>
+              <pitch>59</pitch>
               <tpc>19</tpc>
               </Note>
             </Chord>
@@ -17883,7 +17772,7 @@
                     </location>
                   </next>
                 </Spanner>
-              <pitch>38</pitch>
+              <pitch>50</pitch>
               <tpc>16</tpc>
               </Note>
             <Note>
@@ -17898,8 +17787,23 @@
                     </location>
                   </next>
                 </Spanner>
-              <pitch>42</pitch>
+              <pitch>54</pitch>
               <tpc>20</tpc>
+              </Note>
+            <Note>
+              <eid>KKiEOsrksM_xj7TSV3N0uG</eid>
+              <Spanner type="Tie">
+                <Tie>
+                  <eid>0iZ4qX/jD6L_Yuq6Txgq/sG</eid>
+                  </Tie>
+                <next>
+                  <location>
+                    <measures>1</measures>
+                    </location>
+                  </next>
+                </Spanner>
+              <pitch>55</pitch>
+              <tpc>15</tpc>
               </Note>
             <Note>
               <eid>z5dBuyqG5rE_6Y+uFGfM0hL</eid>
@@ -17913,7 +17817,7 @@
                     </location>
                   </next>
                 </Spanner>
-              <pitch>45</pitch>
+              <pitch>57</pitch>
               <tpc>17</tpc>
               </Note>
             </Chord>
@@ -17933,7 +17837,7 @@
                     </location>
                   </prev>
                 </Spanner>
-              <pitch>38</pitch>
+              <pitch>50</pitch>
               <tpc>16</tpc>
               </Note>
             <Note>
@@ -17945,8 +17849,20 @@
                     </location>
                   </prev>
                 </Spanner>
-              <pitch>42</pitch>
+              <pitch>54</pitch>
               <tpc>20</tpc>
+              </Note>
+            <Note>
+              <eid>0HqD0g1IG8B_QmGkbLRvyRC</eid>
+              <Spanner type="Tie">
+                <prev>
+                  <location>
+                    <measures>-1</measures>
+                    </location>
+                  </prev>
+                </Spanner>
+              <pitch>55</pitch>
+              <tpc>15</tpc>
               </Note>
             <Note>
               <eid>fiG9EBjgG5N_fz+HGOeEb4O</eid>
@@ -17957,7 +17873,7 @@
                     </location>
                   </prev>
                 </Spanner>
-              <pitch>45</pitch>
+              <pitch>57</pitch>
               <tpc>17</tpc>
               </Note>
             </Chord>
@@ -18880,6 +18796,8 @@
           <Spanner type="HairPin">
             <HairPin>
               <subtype>0</subtype>
+              <beginHookHeight>-1.9</beginHookHeight>
+              <endHookHeight>-1.9</endHookHeight>
               <eid>2/33AwGl2eC_ZToyXuVnvvD</eid>
               <Segment>
                 <subtype>0</subtype>
@@ -19768,6 +19686,8 @@
           <Spanner type="HairPin">
             <HairPin>
               <subtype>1</subtype>
+              <beginHookHeight>-1.9</beginHookHeight>
+              <endHookHeight>-1.9</endHookHeight>
               <eid>QlR6jA+nEEO_duKCyAwKQHF</eid>
               <Segment>
                 <subtype>0</subtype>
